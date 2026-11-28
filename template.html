@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>South Stellazh: торговые стеллажи и кассовое оборудование в Шымкенте</title>
+<meta name="description" content="Торговые и складские стеллажи производства Иран, комплектующие и кассовое оборудование. Всё в наличии на складе в Шымкенте. Цены по WhatsApp {{PHONE_H}}.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="South Stellazh — стеллажи и кассы в Шымкенте">
+<meta property="og:description" content="Стеллажи из Ирана, комплектующие и кассовое оборудование в наличии на складе в Шымкенте.">
+<meta property="og:url" content="https://southstell.kz/">
+<link rel="canonical" href="https://southstell.kz/">
+<link rel="icon" href="mark.png" type="image/png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0b1a2e; --navy: #032851; --muted: #5b6472; --rule: #dde1e7; --bg: #ffffff; --soft: #f5f6f8;
+    --sans: "IBM Plex Sans", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+    --gut: clamp(16px, 4vw, 48px); --max: 1240px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  html { scroll-padding-top: 72px; }
+  body { font: 16px/1.6 var(--sans); color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  h1, h2, h3 { font-weight: 500; letter-spacing: -0.02em; margin: 0; }
+  p { margin: 0; }
+  .wrap { width: min(100% - 2 * var(--gut), var(--max)); margin-inline: auto; }
+  .mono { font-family: var(--mono); font-size: 13px; letter-spacing: 0; }
+  .label { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+  :focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: var(--gut); top: 12px; background: #fff; padding: 8px 12px; z-index: 20; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 22px;
+         border-radius: 4px; font: 500 15px/1 var(--sans); text-decoration: none; border: 1px solid var(--navy); white-space: nowrap;
+         transition: background .15s ease, color .15s ease, transform .1s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn--fill { background: var(--navy); color: #fff; }
+  .btn--fill:hover { background: #0a3a70; }
+  .btn--line { color: var(--navy); background: transparent; }
+  .btn--line:hover { background: var(--soft); }
+
+  /* шапка */
+  .top { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--rule); }
+  .top .wrap { display: flex; align-items: center; gap: 32px; height: 64px; }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; letter-spacing: .08em; font-size: 14px; color: var(--navy); }
+  .logo img { width: 30px; height: 30px; }
+  .top nav { display: flex; gap: 24px; font-size: 15px; }
+  .top nav a { text-decoration: none; color: var(--muted); }
+  .top nav a:hover { color: var(--ink); }
+  .top__right { margin-left: auto; display: flex; align-items: center; gap: 20px; }
+  .top__phone { font-family: var(--mono); font-size: 14px; text-decoration: none; white-space: nowrap; }
+  .top .btn { min-height: 40px; padding: 0 16px; font-size: 14px; }
+
+  /* первый экран */
+  .hero { padding: clamp(56px, 9vw, 120px) 0 clamp(48px, 7vw, 96px); border-bottom: 1px solid var(--rule); }
+  .hero__grid { display: grid; grid-template-columns: 1fr 360px; gap: 64px; align-items: end; }
+  .hero h1 { font-size: clamp(38px, 6.2vw, 80px); line-height: 1.02; letter-spacing: -0.035em; max-width: 13ch; }
+  .hero h1 span { color: var(--muted); }
+  .hero__lead { margin-top: 28px; font-size: clamp(17px, 1.6vw, 20px); color: var(--muted); max-width: 46ch; }
+  .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+  .facts { margin: 0; border-top: 1px solid var(--ink); }
+  .facts div { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .facts dt { font-family: var(--mono); font-size: 13px; color: var(--muted); padding-top: 2px; }
+  .facts dd { margin: 0; font-weight: 500; }
+  .facts a { text-decoration: none; }
+
+  /* секции */
+  .sec { padding: clamp(64px, 9vw, 120px) 0; border-bottom: 1px solid var(--rule); }
+  .sec__head { display: grid; grid-template-columns: 200px 1fr; gap: 32px; margin-bottom: 56px; }
+  .sec__head h2 { font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; max-width: 18ch; }
+  .sec__head p { margin-top: 16px; color: var(--muted); max-width: 56ch; font-size: 17px; }
+
+  /* каталог */
+  .catnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 40px 232px; padding: 0; list-style: none; }
+  .catnav a { display: inline-block; padding: 8px 14px; border: 1px solid var(--rule); border-radius: 999px; font-size: 14px; text-decoration: none; }
+  .catnav a:hover { border-color: var(--navy); }
+  .cat { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 40px 0; border-top: 1px solid var(--ink); }
+  .cat__head h3 { font-size: 20px; line-height: 1.3; }
+  .cat__head p { margin-top: 10px; font-size: 14px; color: var(--muted); }
+  .cat { grid-template-columns: 200px 1fr; }
+  .cat__head { grid-column: 1; }
+  .items { grid-column: 2; list-style: none; margin: 0; padding: 0; }
+  .item { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) auto; gap: 24px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .item:first-child { padding-top: 0; }
+  .item__name { font-weight: 500; }
+  .item__spec { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+  .item__ask { font-size: 14px; color: var(--navy); text-decoration: none; white-space: nowrap; border-bottom: 1px solid transparent; transition: border-color .15s; }
+  .item__ask::after { content: " →"; }
+  .item:hover .item__ask, .item__ask:hover { border-color: var(--navy); }
+
+  /* цвета */
+  .ral { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--ink); margin-left: 232px; }
+  .ral li { display: grid; gap: 6px; padding: 20px 20px 20px 0; border-bottom: 1px solid var(--rule); }
+  .ral .sw { width: 100%; height: 88px; border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); margin-bottom: 8px; }
+
+  /* как заказать */
+  .steps { list-style: none; margin: 0 0 0 232px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; counter-reset: s; }
+  .steps li { border-top: 1px solid var(--ink); padding-top: 20px; counter-increment: s; }
+  .steps li::before { content: "0" counter(s); display: block; font-family: var(--mono); font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+  .steps h3 { font-size: 20px; margin-bottom: 8px; }
+  .steps p { color: var(--muted); }
+
+  /* контакты */
+  .contact { background: var(--navy); color: #fff; padding: clamp(64px, 9vw, 120px) 0; }
+  .contact .label { color: #9fb0c8; }
+  .contact__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; }
+  .contact h2 { font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; max-width: 14ch; margin-top: 16px; }
+  .contact__phone { display: inline-block; margin-top: 32px; font-family: var(--mono); font-size: clamp(24px, 3vw, 36px); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.35); }
+  .contact__phone:hover { border-color: #fff; }
+  .contact dl { margin: 0; border-top: 1px solid rgba(255,255,255,.4); }
+  .contact dl div { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.18); }
+  .contact dt { font-family: var(--mono); font-size: 13px; color: #9fb0c8; padding-top: 2px; }
+  .contact dd { margin: 0; }
+  .contact .btn--fill { background: #fff; color: var(--navy); border-color: #fff; margin-top: 32px; }
+  .contact .btn--fill:hover { background: #e8edf4; }
+
+  footer { padding: 28px 0; font-size: 13px; color: var(--muted); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+  .bar { display: none; }
+
+  @media (max-width: 1023px) {
+    .top nav { display: none; }
+    .hero__grid, .contact__grid { grid-template-columns: 1fr; gap: 48px; }
+    .sec__head, .cat { grid-template-columns: 1fr; gap: 16px; }
+    .items { grid-column: 1; }
+    .catnav, .ral, .steps { margin-left: 0; }
+    .ral { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 639px) {
+    .top__phone { display: none; }
+    .top .btn { display: none; }
+    .item { grid-template-columns: 1fr auto; gap: 4px 16px; }
+    .item__spec { grid-column: 1; grid-row: 2; }
+    .item__ask { grid-column: 2; grid-row: 1 / span 2; }
+    .item__ask { font-size: 0; }
+    .item__ask::after { content: "Цена →"; font-size: 14px; }
+    .steps { grid-template-columns: 1fr; }
+    .hero__cta .btn { flex: 1 1 100%; }
+    .facts div, .contact dl div { grid-template-columns: 110px 1fr; }
+    body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+    .bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; gap: 8px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+           background: #fff; border-top: 1px solid var(--rule); }
+    .bar .btn { flex: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"South Stellazh","url":"https://southstell.kz/","telephone":"+{{PHONE}}",
+ "address":{"@type":"PostalAddress","addressLocality":"Шымкент","addressCountry":"KZ"},"sameAs":["{{IG}}"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#main"><img src="mark.png" alt="" width="30" height="30">SOUTH STELLAZH</a>
+    <nav aria-label="Разделы">
+      <a href="#catalog">Каталог</a>
+      <a href="#colors">Цвета</a>
+      <a href="#order">Как заказать</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="top__right">
+      <a class="top__phone" href="tel:+{{PHONE}}">{{PHONE_H}}</a>
+      <a class="btn btn--fill" href="{{WA}}" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="label">Торговое оборудование · Шымкент</p>
+        <h1 style="margin-top:20px">Стеллажи и кассы для магазинов <span>и складов</span></h1>
+        <p class="hero__lead">Торговые и складские стеллажи производства Иран, комплектующие к ним и кассовое оборудование. Всё в наличии на складе в Шымкенте.</p>
+        <div class="hero__cta">
+          <a class="btn btn--fill" href="{{WA}}" target="_blank" rel="noopener">Написать в WhatsApp</a>
+          <a class="btn btn--line" href="#catalog">Смотреть каталог</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Производство</dt><dd>Иран</dd></div>
+        <div><dt>Наличие</dt><dd>Склад в Шымкенте</dd></div>
+        <div><dt>Позиций</dt><dd>{{TOTAL}} в каталоге</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+{{PHONE}}">{{PHONE_H}}</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec" id="catalog" aria-labelledby="catalog-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="label">01 — Каталог</p>
+        <div>
+          <h2 id="catalog-h">Что есть на складе</h2>
+          <p>Готовые стеллажи и отдельные детали. Нажмите «Узнать цену» у нужной позиции, и сообщение в WhatsApp заполнится само.</p>
+        </div>
+      </div>
+      <ul class="catnav">
+        <li><a href="#shelving">Торговые стеллажи</a></li>
+        <li><a href="#shelves">Полки и лотки</a></li>
+        <li><a href="#warehouse">Easy Rack</a></li>
+        <li><a href="#pos">Кассовое оборудование</a></li>
+        <li><a href="#store">Для магазина</a></li>
+      </ul>
+      {{CATALOG}}
+    </div>
+  </section>
+
+  <section class="sec" id="colors" aria-labelledby="colors-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="label">02 — Цвета</p>
+        <div>
+          <h2 id="colors-h">Цвета покраски</h2>
+          <p>Стеллажи и детали в четырёх цветах. Наличие нужного цвета уточняйте в WhatsApp.</p>
+        </div>
+      </div>
+      <ul class="ral">{{RAL}}</ul>
+    </div>
+  </section>
+
+  <section class="sec" id="order" aria-labelledby="order-h">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="label">03 — Заказ</p>
+        <div><h2 id="order-h">Как заказать</h2></div>
+      </div>
+      <ol class="steps">
+        <li><h3>Напишите, что нужно</h3><p>Позиции из каталога или размеры и фото помещения, если нужен стеллаж целиком.</p></li>
+        <li><h3>Получите цену</h3><p>Ответим в WhatsApp: наличие, цена и комплектация под ваш зал.</p></li>
+        <li><h3>Заберите со склада</h3><p>Товар уже в Шымкенте, ждать поставку не нужно.</p></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap contact__grid">
+    <div>
+      <p class="label">04 — Контакты</p>
+      <h2 id="contact-h">Узнать цену и наличие</h2>
+      <a class="contact__phone" href="tel:+{{PHONE}}">{{PHONE_H}}</a><br>
+      <a class="btn btn--fill" href="{{WA}}" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    </div>
+    <dl>
+      <div><dt>Город</dt><dd>Шымкент</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="{{WA}}" target="_blank" rel="noopener">{{PHONE_H}}</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="{{IG}}" target="_blank" rel="noopener">@south.stellazh</a></dd></div>
+      <div><dt>Склад</dt><dd>Адрес в Instagram, раздел «Адрес»</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 South Stellazh</span>
+    <span>Торговое оборудование, стеллажи и кассы в Шымкенте</span>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Быстрая связь">
+  <a class="btn btn--line" href="tel:+{{PHONE}}">Позвонить</a>
+  <a class="btn btn--fill" href="{{WA}}" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+</body>
+</html>
